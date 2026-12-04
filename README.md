@@ -1,6 +1,6 @@
 # Shortlist: AI hiring agent with a professional network
 
-![CI](https://github.com/chaitanyasg064/Ai-HiringAgent/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/chaitanyasg064/Shortlist/actions/workflows/ci.yml/badge.svg)
 
 A small LinkedIn-style product built around an AI screening engine. People sign up, build a profile and connect with each other. Recruiters post jobs. Candidates apply and answer AI-written interview questions, an LLM scores each answer, and the recruiter sees applicants ranked by score.
 
